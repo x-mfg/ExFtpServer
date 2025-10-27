@@ -1,0 +1,15 @@
+C:\Users\ray\Documents\GitHub\ExFtpServer\bin\Release\net8.0\ExFtpServer.pfx
+C:\Users\ray\Documents\GitHub\ExFtpServer\bin\Release\net8.0\ExFtpServer.exe
+C:\Users\ray\Documents\GitHub\ExFtpServer\bin\Release\net8.0\ExFtpServer.deps.json
+C:\Users\ray\Documents\GitHub\ExFtpServer\bin\Release\net8.0\ExFtpServer.runtimeconfig.json
+C:\Users\ray\Documents\GitHub\ExFtpServer\bin\Release\net8.0\ExFtpServer.dll
+C:\Users\ray\Documents\GitHub\ExFtpServer\bin\Release\net8.0\ExFtpServer.pdb
+C:\Users\ray\Documents\GitHub\ExFtpServer\obj\Release\net8.0\ExFtpServer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ray\Documents\GitHub\ExFtpServer\obj\Release\net8.0\ExFtpServer.AssemblyInfoInputs.cache
+C:\Users\ray\Documents\GitHub\ExFtpServer\obj\Release\net8.0\ExFtpServer.AssemblyInfo.cs
+C:\Users\ray\Documents\GitHub\ExFtpServer\obj\Release\net8.0\ExFtpServer.csproj.CoreCompileInputs.cache
+C:\Users\ray\Documents\GitHub\ExFtpServer\obj\Release\net8.0\ExFtpServer.dll
+C:\Users\ray\Documents\GitHub\ExFtpServer\obj\Release\net8.0\refint\ExFtpServer.dll
+C:\Users\ray\Documents\GitHub\ExFtpServer\obj\Release\net8.0\ExFtpServer.pdb
+C:\Users\ray\Documents\GitHub\ExFtpServer\obj\Release\net8.0\ExFtpServer.genruntimeconfig.cache
+C:\Users\ray\Documents\GitHub\ExFtpServer\obj\Release\net8.0\ref\ExFtpServer.dll

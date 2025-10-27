@@ -1,0 +1,3 @@
+C:\Users\ray\Documents\GitHub\ExFtpServer\bin\Release\net8.0\publish\win-x64\ExFtpServer.pdb
+C:\Users\ray\Documents\GitHub\ExFtpServer\bin\Release\net8.0\publish\win-x64\ExFtpServer.pfx
+C:\Users\ray\Documents\GitHub\ExFtpServer\bin\Release\net8.0\publish\win-x64\ExFtpServer.exe
